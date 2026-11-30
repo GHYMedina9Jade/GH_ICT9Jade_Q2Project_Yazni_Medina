@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About the Creator | O.B. Montessori Center</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        .navbar {
+            background-color: #071d49;
+        }
+
+        .navbar-brand, .nav-link {
+            color: white !important;
+            font-weight: 600;
+        }
+
+        .nav-link:hover {
+            color: #e6bd55 !important;
+        }
+
+        .creator-hero {
+            background: linear-gradient(rgba(5, 25, 65, 0.80), rgba(5, 25, 65, 0.80)), url('IMAGES/school.jpg');
+            background-size: cover;
+            background-position: center;
+            min-height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 60px 20px;
+        }
+
+        .creator-hero h1 {
+            color: #e6bd55;
+            font-size: 48px;
+            font-weight: bold;
+        }
+
+        .creator-section {
+            padding: 70px 20px;
+        }
+
+        .creator-card {
+            background-color: white;
+            border-radius: 18px;
+            padding: 40px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .creator-image {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 7px solid #e6bd55;
+        }
+
+        .section-title {
+            color: #071d49;
+            font-weight: bold;
+        }
+
+        .creator-name {
+            color: #071d49;
+            font-weight: bold;
+            font-size: 30px;
+        }
+
+        .info-card {
+            background-color: #071d49;
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            height: 100%;
+            transition: 0.3s;
+        }
+
+        .info-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .info-card h4 {
+            color: #e6bd55;
+            font-weight: bold;
+        }
+
+        .highlight-section {
+            background-color: #071d49;
+            color: white;
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+        .highlight-section h2 {
+            color: #e6bd55;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #04132f;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer span {
+            color: #e6bd55;
+        }
+
+        @media (max-width: 768px) {
+            .creator-hero h1 {
+                font-size: 35px;
+            }
+
+            .creator-card {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">OBMC</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="page2.html">Courses Offered</a></li>
+                <li class="nav-item"><a class="nav-link" href="page3.html">Enroll Now</a></li>
+                <li class="nav-item"><a class="nav-link" href="page4.html">Contact Us</a></li>
+                <li class="nav-item"><a class="nav-link active" href="page5.html">About the Creator</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header class="creator-hero">
+    <div class="container">
+        <h1>Behind the Website</h1>
+        <p class="fs-5 mt-3">Get to know the student and creative mind behind this project.</p>
+    </div>
+</header>
+
+<section class="creator-section">
+    <div class="container">
+        <div class="creator-card">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5 text-center">
+                   <img src="IMAGES/creator.jpg" alt="Creator's Profile Picture" class="creator-image"> 
+                </div>
+
+                <div class="col-lg-7">
+                    <p class="text-uppercase fw-bold mb-2" style="color: #c49a27; letter-spacing: 3px;">Meet the Creator</p>
+                    <h2 class="creator-name">Yazni Liyahn Medina</h2>
+                    <p class="text-muted fw-semibold">Student Web Designer</p>
+                    <p class="mt-4">Hello! I am the student behind this website project. I created this website to present the programs, campuses, and educational opportunities offered by O.B. Montessori Center.</p>
+                    <p>Through this project, I was able to explore web design, improve my coding skills, and express my creativity through the use of HTML, CSS, and Bootstrap.</p>
+                    <a href="index.html" class="btn btn-warning fw-bold mt-3 px-4">Explore the Website</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="section-title">About This Project</h2>
+            <p class="text-muted">The inspiration and purpose behind this website.</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="info-card">
+                    <h4>Purpose</h4>
+                    <p class="mb-0">To create an informative and accessible website that introduces visitors to O.B. Montessori Center.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="info-card">
+                    <h4>Inspiration</h4>
+                    <p class="mb-0">Inspired by the school's educational environment, values, and commitment to helping students grow.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="info-card">
+                    <h4>What I Learned</h4>
+                    <p class="mb-0">This project helped me develop my understanding of HTML, CSS, Bootstrap, website layouts, and creative design.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="highlight-section">
+    <div class="container">
+        <h2>Creativity Meets Learning</h2>
+        <p class="fs-5 mt-3 mb-0">Every line of code is an opportunity to learn something new.</p>
+    </div>
+</section>
+
+<footer>
+    <p class="mb-1">O.B. Montessori Center</p>
+    <p class="mb-0">© 2026 OBMC | <span>Learning for Life</span></p>
+</footer>
+
+</body>
+</html>

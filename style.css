@@ -1,0 +1,159 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #243447;
+}
+
+.navbar {
+    background-color: #071b2d;
+    padding: 15px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #d4af37 !important;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    color: white !important;
+    margin: 0 5px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #d4af37 !important;
+}
+
+#obmcCarousel {
+    position: relative;
+}
+
+.slide-img {
+    height: 600px;
+    object-fit: cover;
+    filter: brightness(55%);
+}
+
+.carousel-caption {
+    position: absolute;
+    top: 50%;
+    left: 12%;
+    right: 12%;
+    bottom: auto;
+    transform: translateY(-50%);
+    text-align: left;
+}
+
+.carousel-caption h1 {
+    color: white;
+    font-size: clamp(32px, 5vw, 60px);
+    font-weight: bold;
+    margin-bottom: 15px;
+    animation: fadeIn 1.2s ease;
+}
+
+.carousel-caption p {
+    font-size: 18px;
+}
+
+.slide-label {
+    color: #e5c65d;
+    font-weight: bold;
+    letter-spacing: 4px;
+    font-size: 14px !important;
+}
+
+.carousel-caption .btn {
+    padding: 12px 25px;
+    border-radius: 30px;
+    margin-top: 15px;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 8%;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+h2 {
+    color: #102a43;
+    font-weight: bold;
+}
+
+.btn-warning {
+    background-color: #d4af37;
+    border: none;
+    font-weight: bold;
+}
+
+.btn-warning:hover {
+    background-color: #b99729;
+}
+
+footer {
+    background-color: #071b2d;
+    color: white;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .slide-img {
+        height: 480px;
+    }
+
+    .carousel-caption {
+        left: 10%;
+        right: 10%;
+    }
+
+    .carousel-caption h1 {
+        font-size: 30px;
+    }
+
+    .carousel-caption p {
+        font-size: 14px;
+    }
+}
+.campus-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.campus-card:hover {
+    transform: translateY(-8px);
+}
+
+.campus-card img {
+    height: 230px;
+    object-fit: cover;
+}
+
+.campus-card h5 {
+    color: #142b4a;
+    font-weight: bold;
+}
